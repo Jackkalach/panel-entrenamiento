@@ -1,0 +1,29 @@
+:root,
+[data-tema="light"] {
+  --mist-bg: #fbfaf9;
+  --mist-surface: #ffffff;
+  --mist-border: #e7e3df;
+  --mist-text: #1b1a18;
+  --mist-text-muted: #6f6a63;
+  color-scheme: light;
+}
+
+[data-tema="dark"] {
+  --mist-bg: #14120f;
+  --mist-surface: #1c1916;
+  --mist-border: #322c26;
+  --mist-text: #f4f1ed;
+  --mist-text-muted: #9c948a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--mist-bg);
+  color: var(--mist-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, button, select { font-family: inherit; }
